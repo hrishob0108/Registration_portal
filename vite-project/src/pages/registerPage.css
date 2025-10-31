@@ -1,0 +1,164 @@
+/* ✅ Full-screen center layout */
+/* Full-screen center container */
+.register-container {
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center;     /* vertical center */
+  height: 100vh;           /* full viewport height */
+  width: 100vw;
+  background: linear-gradient(135deg, #4a90e2, #6a11cb);
+  font-family: "Poppins", sans-serif;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Form card */
+.register-form {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  padding: 40px 50px;
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* center content horizontally */
+  justify-content: center; /* center content vertically inside form */
+  text-align: center;    /* text inside form centered */
+  box-sizing: border-box;
+}
+
+/* Step sections */
+.step {
+  width: 100%;
+  text-align: center;
+  animation: fadeIn 0.4s ease;
+}
+/* Validation error messages */
+.error {
+  color: #a80000;        /* red text for error */
+  font-size: 0.9rem;     /* slightly smaller than input text */
+  margin-top: -10px;     /* reduce space between input and error */
+  margin-bottom: 10px;   /* space before next element */
+  text-align: left;      /* align to the left inside form */
+  width: 100%;           /* make it span full input width */
+}
+
+
+.title {
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  color: #333;
+  font-weight: 600;
+}
+.lead {
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  color: #333;
+  font-weight: 600;
+}
+.member {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  color: #555;
+  font-weight: 500;
+}
+
+/* Inputs */
+input,
+select {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 10px 0 20px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: #6a11cb;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 22px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.next-btn,
+.submit-btn {
+  background: #6a11cb;
+  color: #fff;
+}
+
+.next-btn:hover,
+.submit-btn:hover {
+  background: #4a90e2;
+  transform: scale(1.03);
+}
+
+.nav-buttons {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 15px;
+}
+
+.nav-buttons button {
+  background: #eee;
+  color: #333;
+}
+
+.nav-buttons button:hover {
+  background: #ddd;
+}
+
+/* Messages */
+.message {
+  margin-top: 20px;
+  font-weight: 600;
+  padding: 10px 15px;
+  border-radius: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+.message.success {
+  color: #0a8500;
+  background: #e1ffe1;
+}
+
+.message.error {
+  color: #a80000;
+  background: #ffe1e1;
+}
+
+/* Smooth fade */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ✅ Small screen fixes */
+@media (max-width: 600px) {
+  .register-form {
+    padding: 30px 25px;
+  }
+  .title {
+    font-size: 1.5rem;
+  }
+}
